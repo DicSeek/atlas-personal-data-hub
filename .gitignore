@@ -1,0 +1,21 @@
+node_modules
+dist
+*.local
+.DS_Store
+*.log
+.vscode
+.idea
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secret*
+secrets/
+
+# Real user data exports — never commit
+*.csv
+/data/
+/exports/

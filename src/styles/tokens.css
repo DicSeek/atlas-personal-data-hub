@@ -1,0 +1,78 @@
+/* Design tokens extracted from design/concept-overview.png */
+:root {
+  /* surfaces */
+  --backdrop: #e9e9e9;
+  --canvas: #f2f2f2;
+  --rail: #ebeaeb;
+  --topbar: #f1f1f1;
+  --panel: #f4f5f3;
+  --panel-raised: #f7f7f7;
+  --field: #ededed;
+  --table-head: #e8e9e9;
+  --row-hover: #ececec;
+  --input: #fbfbfb;
+  --tab-idle: #f7f7f7;
+  --tab-active: #dfe9fb;
+  --tab-active-border: #9dbcf3;
+  --tabbar: #ede9e7;
+  --task-field: #f1f1f1;
+  --filter: #e7e5e5;
+
+  /* ink */
+  --ink: #000000;
+  --ink-soft: #1a1a1a;
+  --ink-muted: #4a4a4a;
+  --ink-faint: #6b6b6b;
+  --ink-ghost: #8c8c8c;
+  --ink-done: #7e7a79;
+  --stat-ink: #5d5d5d;
+
+  /* lines */
+  --line: #dcdcd9;
+  --line-soft: #e2e2e0;
+  --line-strong: #c9c9c6;
+  --check-border: #c9c9c6;
+
+  /* accent + series */
+  --accent: #155bc4;
+  --accent-hover: #114fa9;
+  --accent-tint: #e6edf9;
+  --focus: #0041ff;
+  --series-code: #236ee7;
+  --series-reading: #f9cc1d;
+  --series-fitness: #3eb465;
+  --series-finance: #7a4fd6;
+  --status-ok: #3ca25d;
+  --status-warn: #f5bc14;
+  --status-idle: #7c7b76;
+
+  /* measured from concept-overview.png */
+  --mark: #1057b8;
+  --btn: #1457be;
+  --btn-hover: #124ea8;
+
+  /* radius */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+
+  /* type */
+  --font: 'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fs-display: 37px;
+  --fs-stat: 72px;
+  --fs-h1: 24px;
+  --fs-h2: 22px;
+  --fs-body: 14px;
+  --fs-label: 13px;
+  --fs-caption: 12px;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 160ms;
+
+  /* layout */
+  --rail-w: 121px;
+  --topbar-h: 87px;
+  --page-pad: 38px;
+  --page-max: 1312px;
+}
